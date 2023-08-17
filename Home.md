@@ -3,9 +3,9 @@
 
 | Nombres        | Correo                       | 
 |----------------|------------------------------|
-| Sara Ramirez   |  sg.ramirez940@uniandes.edu.co |
-| Jenny Idarraga |  j.idarragar@uniandes.edu.co |
+| Sara Ramírez   |  sg.ramirez940@uniandes.edu.co |
+| Jenny Idárraga |  j.idarragar@uniandes.edu.co |
 | Gerardo Castro |  g.castrot@uniandes.edu.co   |
-| Javier Leon    |  ja.leon1874@uniandes.edu.co |
+| Javier León    |  ja.leon1874@uniandes.edu.co |
 
 
