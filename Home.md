@@ -1,5 +1,5 @@
 ## Proyecto Final ABC Jobs
-### Integrantes:
+### Integrantes
 
 | Nombres        | Correo                       | 
 |----------------|------------------------------|
