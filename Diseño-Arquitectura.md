@@ -1,4 +1,10 @@
 ## Vista Funcional
+* Se agrega estilo de arquitectura N-niveles
+### Táctica de arquitectura para Seguridad (detección de ataques):
+* Basada en control de acceso: Para el experimento en el atributo de Seguridad se agregan los componentes Autorizador y Certificador.
+### Táctica de arquitectura para Disponibilidad (detección de fallas): 
+* Monitoreo: Para el experimento en el atributo de Disponibilidad se agrega el componente Monitor
+
 ![componentes-proyecto-seguridad](https://github.com/ProyectoFinal-Grupo3-ABCJobs/ABCJobs-PortalWeb-Backend/assets/98658428/743d78a6-ed47-470a-b62f-931261a0d5d6)
 
 ----------
