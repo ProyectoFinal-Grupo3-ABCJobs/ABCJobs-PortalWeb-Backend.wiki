@@ -3,8 +3,12 @@
 
 ----------
 ## Vista Despliegue
-### Diagrama Experimento Seguridad
+### Diagrama Experimento en Local de Seguridad 
+![DiagramaDespliegue_ExperimentoLocalSeguridad](https://github.com/ProyectoFinal-Grupo3-ABCJobs/ABCJobs-PortalWeb-Backend/assets/47510502/1ec716e4-7b9f-42c8-a60b-e8c5ab396cd1)
+
 ### Diagrama Experimento Disponibilidad
+![Despliegue_ExperimentoSeguridad](https://github.com/ProyectoFinal-Grupo3-ABCJobs/ABCJobs-PortalWeb-Backend/assets/47510502/7ae74b51-4fe5-43d0-bb7d-8ad1ee94442a)
+
 
 ----------------
 ## Vista Información
