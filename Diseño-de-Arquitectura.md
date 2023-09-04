@@ -1,1 +1,1 @@
-Diseño de Arquitectura
+Diseño de Arquitectura [https://github.com/ProyectoFinal-Grupo3-ABCJobs/ABCJobs-PortalWeb-Backend/wiki/Diagrama-Vista-funcional]
