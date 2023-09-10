@@ -9,4 +9,5 @@ El detalle de los experimentos estan definidos en el documento: [ver documento](
 Componente color azul: son los componentes que vamos a usar en el experimento para el experimento de Seguridad:
 El detalle de los experimentos estan definidos en el documento: [ver documento](https://uniandes-my.sharepoint.com/:p:/g/personal/g_castrot_uniandes_edu_co/EQuNU1NNIyNKvaQepmtSWiUBwxdLAjodXDb7Lo_agtvJyw?e=Gk8Nya)
 
-![Despliegue_ExperimentoDisponibilidad](https://github.com/ProyectoFinal-Grupo3-ABCJobs/ABCJobs-PortalWeb-Backend/assets/47510502/0116fcb5-0b8c-4b93-a9d6-25200b1777cd)
+
+![Ciclo04_Proyecto_I_Experimentos](https://github.com/ProyectoFinal-Grupo3-ABCJobs/ABCJobs-PortalWeb-Backend/assets/47510502/490cfbb4-0077-44c8-9a8b-b7d418ec5b63)
