@@ -3,7 +3,7 @@
 
 |Nombre   |Ubicación (url/directorio)   |Propósito   |
 |---|---|---|
-|MISW4201-202214-Backend-Grupo14   |https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo14  |Repositorio del código Backend para la aplicación E-Porra y documentación del proyecto   |
+|ABCJobs-PortalWeb-Backend   |https://github.com/ProyectoFinal-Grupo3-ABCJobs/ABCJobs-PortalWeb-Backend    |Repositorio del código Backend para el proyecto ABC Jobs   |
 |MISW4201-202214-Frontend-Grupo14    |https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Frontend-Grupo14  |Repositorio del código Frontend para la aplicación E-Porra   |
 
   
