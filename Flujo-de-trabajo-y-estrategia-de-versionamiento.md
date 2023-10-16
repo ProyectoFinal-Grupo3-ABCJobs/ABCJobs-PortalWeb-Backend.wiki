@@ -21,7 +21,8 @@
 ### Flujo
 ---
 
-![](./../../../assets/images/gitflow.jpg)
+![flujoGitFlow](https://github.com/ProyectoFinal-Grupo3-ABCJobs/ABCJobs-PortalWeb-Backend/assets/47510502/846cc907-8aed-4882-aded-479039bf29f5)
+
   
 ### Acuerdos
 | Acción                                                                                                                                                                   | Quién               | Cuándo    | Dónde                       |
