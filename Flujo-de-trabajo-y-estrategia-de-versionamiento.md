@@ -4,7 +4,7 @@
 |Nombre   |Ubicación (url/directorio)   |Propósito   |
 |---|---|---|
 |ABCJobs-PortalWeb-Backend   |https://github.com/ProyectoFinal-Grupo3-ABCJobs/ABCJobs-PortalWeb-Backend    |Repositorio del código Backend para el proyecto ABCJobs   |
-|ABCJobs-PortalWeb-Frontend    |https://github.com/ProyectoFinal-Grupo3-ABCJobs/ABCJobs-PortalWeb-Frontend  |Repositorio del código Frontend para el proyecto ABCJobs  |
+|ABCJobs-PortalWeb-Frontend    |https://github.com/ProyectoFinal-Grupo3-ABCJobs/ABCJobs-PortalWeb-Frontend.git  |Repositorio del código Frontend para el proyecto ABCJobs  |
 
   
 ### Ramas
